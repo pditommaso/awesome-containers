@@ -63,3 +63,4 @@ Misc
 * [https://github.com/shipwright-io/build](https://github.com/shipwright-io/build) - framework for building container images on Kubernetes
 * [micromamba-docker](https://github.com/mamba-org/micromamba-docker) - Rapid builds of small Conda-based containers using micromamba.
 * [ContainerSSH](https://github.com/ContainerSSH/ContainerSSH) - Launch containers on demand
+* [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Docker Compose migration preflight checklist and normalized JSON comparison CLI.
