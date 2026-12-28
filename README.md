@@ -37,6 +37,7 @@ Micro-VMs
 * [Katacontainers](https://katacontainers.io/) - The speed of containers, the security of VMs
 * [Colima](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup
 * [UTM](https://github.com/utmapp/UTM) - Virtual machines for iOS and macOS
+* [virtax](https://github.com/boxd-sh/virtax) - Source-available platform that runs OCI images as KVM microVMs across servers, with orchestration, storage and networking under one API
 
 Image collections
 ------------------
